@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "shapes": [
+	{
+	  "name": "Sol",
+	  "icon": "☀️",
+	  "points": [
+		[
+		  0.0,
+		  -0.94
+		],
+		[
+		  0.1631,
+		  -0.6085
+		],
+		[
+		  0.47,
+		  -0.8141
+		],
+		[
+		  0.4455,
+		  -0.4455
+		],
+		[
+		  0.8141,
+		  -0.47
+		],
+		[
+		  0.6085,
+		  -0.1631
+		],
+		[
+		  0.94,
+		  0.0
+		],
+		[
+		  0.6085,
+		  0.1631
+		],
+		[
+		  0.8141,
+		  0.47
+		],
+		[
+		  0.4455,
+		  0.4455
+		],
+		[
+		  0.47,
+		  0.8141
+		],
+		[
+		  0.1631,
+		  0.6085
+		],
+		[
+		  0.0,
+		  0.94
+		],
+		[
+		  -0.1631,
+		  0.6085
+		],
+		[
+		  -0.47,
+		  0.8141
+		],
+		[
+		  -0.4455,
+		  0.4455
+		],
+		[
+		  -0.8141,
+		  0.47
+		],
+		[
+		  -0.6085,
+		  0.1631
+		],
+		[
+		  -0.94,
+		  0.0
+		],
+		[
+		  -0.6085,
+		  -0.1631
+		],
+		[
+		  -0.8141,
+		  -0.47
+		],
+		[
+		  -0.4455,
+		  -0.4455
+		],
+		[
+		  -0.47,
+		  -0.8141
+		],
+		[
+		  -0.1631,
+		  -0.6085
+		]
+	  ]
+	}
+  ],
+  "missions": [
+	{
+	  "id": "wins_5",
+	  "title": "Completa 5 partidas",
+	  "metric": "wins",
+	  "target": 5,
+	  "kind": "hint"
+	},
+	{
+	  "id": "wins_15",
+	  "title": "Completa 15 partidas",
+	  "metric": "wins",
+	  "target": 15,
+	  "kind": "extract"
+	},
+	{
+	  "id": "wins_25",
+	  "title": "Completa 25 partidas",
+	  "metric": "wins",
+	  "target": 25,
+	  "kind": "guides"
+	},
+	{
+	  "id": "wins_30",
+	  "title": "Completa 30 partidas",
+	  "metric": "wins",
+	  "target": 30,
+	  "kind": "pierce"
+	},
+	{
+	  "id": "shapes_5",
+	  "title": "Desbloquea 5 figuras",
+	  "metric": "shapes",
+	  "target": 5,
+	  "kind": "hint"
+	},
+	{
+	  "id": "shapes_12",
+	  "title": "Desbloquea 12 figuras",
+	  "metric": "shapes",
+	  "target": 12,
+	  "kind": "extract"
+	},
+	{
+	  "id": "perfect_3",
+	  "title": "Gana 3 partidas sin perder vidas",
+	  "metric": "perfect",
+	  "target": 3,
+	  "kind": "pierce"
+	},
+	{
+	  "id": "wins_50",
+	  "title": "Completa 50 partidas",
+	  "metric": "wins",
+	  "target": 50,
+	  "kind": "hint"
+	}
+  ]
+}
